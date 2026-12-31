@@ -32,6 +32,10 @@ $workshops = getWorkshops();
                     <?php endforeach; ?> 
                 </tbody> 
             </table> 
+            <p> 
+                Jumlah Yuran:
+                <?= formatRinggit(totalFee($workshops)) ?>
+            </p>
         </div> 
     </main> 
 </body> 
